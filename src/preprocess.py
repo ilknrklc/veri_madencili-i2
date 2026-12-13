@@ -6,7 +6,7 @@ Adımlar:
     3. Mutfak etiketlerini standartlaştırma ("Italian Inspired" -> "Italian" vb.)
     4. Malzeme adlarını temizleme (bozuk adlar, tekil/çoğul)
     5. Pişirme yöntemlerini listeye çevirme
-    6. 7 hedef mutfaktan yalnızca birine ait tarifleri seçme
+    6. 7 hedef mutfaktan yalnızca birine ait ve pişirme yöntemi olan tarifleri seçme
     7. Her mutfaktan eşit sayıda tarif örnekleme (en küçük mutfağın sayısı)
     8. Dosyaları kaydetme
 
@@ -304,6 +304,12 @@ def main():
     before = len(european_df)
     european_df = european_df.drop_duplicates(subset=["Name", "Ingredients"]).copy()
     print("Aynı ad ve malzemeyle tekrar eden tarif (silindi):", before - len(european_df))
+
+    # Analizde malzeme ve pişirme yöntemi birlikte kullanıldığı için
+    # pişirme yöntemi olmayan tarifler çıkarılır
+    before = len(european_df)
+    european_df = european_df[european_df["Cooking_Method_List"].str.len() > 0].copy()
+    print("Pişirme yöntemi olmayan tarif (silindi):", before - len(european_df))
 
     available = european_df["Selected_Cuisine"].value_counts().reindex(TARGET_CUISINES, fill_value=0)
     recipes_per_cuisine = int(available.min())          # en küçük mutfağın tarif sayısı
