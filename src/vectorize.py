@@ -62,7 +62,12 @@ def vectorize(features):
     """Özellik listelerini tarif x özellik 0/1 seyrek matrise çevirir."""
     mlb = MultiLabelBinarizer(sparse_output=True)
     X = mlb.fit_transform(features).tocsr().astype(np.uint8)
-    return X, mlb.classes_
+    names = mlb.classes_
+
+    # Sütunları en sık kullanılandan en aza sırala (eşitlikte alfabetik)
+    counts = np.asarray(X.sum(axis=0)).ravel()
+    order = sorted(range(len(names)), key=lambda i: (-counts[i], names[i]))
+    return X[:, order], names[order]
 
 
 def report(df, X, names):
@@ -105,6 +110,23 @@ def main():
         sparse.save_npz(matrix_path, X)
         pd.Series(names, name="feature").to_csv(names_path, index=False, encoding="utf-8-sig")
         print("Kaydedildi:", matrix_path.relative_to(PROJECT_DIR), "ve", names_path.name)
+
+        if suffix == "":
+            save_readable(df, X, names)
+
+
+def save_readable(df, X, names):
+    """Tarif x özellik 0/1 matrisini Excel'de açılabilen CSV olarak kaydeder."""
+    tables_dir = PROJECT_DIR / "results" / "tables"
+    tables_dir.mkdir(parents=True, exist_ok=True)
+
+    # Her satır bir tarif, her sütun bir malzeme ya da pişirme yöntemi (0/1)
+    matrix = pd.DataFrame(X.toarray(), columns=names)
+    matrix.insert(0, "Selected_Cuisine", df["Selected_Cuisine"].values)
+    matrix.insert(0, "Name", df["Name"].values)
+    matrix.to_csv(tables_dir / "feature_matrix.csv", index=False, **CSV_OPTIONS)
+
+    print("Matris tablosu: results/tables/feature_matrix.csv")
 
 
 if __name__ == "__main__":

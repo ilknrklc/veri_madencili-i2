@@ -1,0 +1,61 @@
+﻿liste;tarif_1;mutfak_1;tarif_2;mutfak_2;cosine;ortak_malzemeler;ortak_yontemler
+ayni_mutfak;Easiest Focaccia Recipe;Italian;Valentino's Pizza Crust;Italian;0.9999999999999997;active yeast, all-purpose flour, olive oil, salt, water, white sugar;bake
+ayni_mutfak;English Caraway Cake;British;Scones;British;0.9428090415820634;all-purpose flour, baking powder, butter, egg, milk, salt, white sugar;bake
+ayni_mutfak;Super Easy Cream Cheese Flan;Spanish;Flan de Queso (Cream Cheese Flan);Spanish;0.8749999999999999;cream cheese, egg, evaporated milk, sweetened condensed milk, vanilla extract, white sugar;bake
+ayni_mutfak;Liquor-Infused Irish Soda Bread;Irish;Irish Soda Bread Muffins;Irish;0.8703882797784891;all-purpose flour, baking powder, baking soda, butter, buttermilk, egg, raisins, salt, white sugar;bake
+ayni_mutfak;Irish Soda Bread;Irish;McNamara's Irish Soda Bread;Irish;0.8432740427115678;all-purpose flour, baking powder, baking soda, egg, raisins, salt, white sugar;bake
+ayni_mutfak;Yorkshire Pudding II;British;Blender Yorkshire Pudding;British;0.8333333333333336;all-purpose flour, egg, milk, salt;bake
+ayni_mutfak;Chocolate Guinness Cupcakes with Irish Cream Frosting;Irish;Chocolate Cupcakes with Bailey's Creme Frosting;Irish;0.8320502943378439;all-purpose flour, baking powder, baking soda, butter, confectioners sugar, egg, irish cream liqueur, salt, unsweetened cocoa powder, vanilla extract, white sugar;bake
+ayni_mutfak;Plum Custard Kuchen;German;German Plum Cake;German;0.8249579113843054;all-purpose flour, baking powder, butter, egg, plum, white sugar;bake
+ayni_mutfak;Versunkener Apfelkuchen (German Sunken Apple Cake);German;Easy German Apple Streusel Pie;German;0.8249579113843054;all-purpose flour, apple, baking powder, egg, unsalted butter, white sugar;bake
+ayni_mutfak;Best Victoria Sponge Cake;British;British Butterfly Cakes;British;0.8249579113843054;butter, confectioners sugar, egg, self-rising flour, vanilla extract, white sugar;bake
+ayni_mutfak;Chocolate Beer Cupcakes With Whiskey Filling And Irish Cream Icing;Irish;Perfect St. Patrick's Day Cake;Irish;0.823529411764706;all-purpose flour, baking soda, bittersweet chocolate, butter, confectioners sugar, egg, irish cream liqueur, irish stout beer, salt, sour cream, unsweetened cocoa powder, white sugar;bake, simmer
+ayni_mutfak;German Pancakes;German;Dutch Babies;German;0.816496580927726;all-purpose flour, butter, egg, milk, salt;bake
+ayni_mutfak;Knoephla Soup;German;Butter Soup;German;0.801783725737273;all-purpose flour, black pepper, butter, egg, onion, parsley, potato, salt, water;boil, reduce, simmer
+ayni_mutfak;Grandma McAndrews' Irish Soda Bread;Irish;Mom's Irish Soda Bread;Irish;0.7999999999999999;all-purpose flour, baking powder, baking soda, buttermilk, egg, salt, white sugar;bake
+ayni_mutfak;Irish Soda Bread IV;Irish;Grandpa McAndrew's Irish Soda Bread;Irish;0.784464540552736;all-purpose flour, baking soda, buttermilk, egg, margarine, raisins, white sugar;bake
+ayni_mutfak;Strudel Dough;German;Honey Cake I;German;0.784464540552736;all-purpose flour, baking powder, egg, salt, vegetable oil, water, white sugar;bake
+ayni_mutfak;Vegetarian Lemon-Rice Soup;Greek;Greek Avgolemono Chicken Soup;Greek;0.7777777777777779;black pepper, egg, lemon, salt;boil, reduce, simmer
+ayni_mutfak;Panellets (Catalan All-Saints Cookies);Spanish;Panellets - Catalan Potato Cookies;Spanish;0.7745966692414835;almonds, potato, white, white sugar;bake, boil
+ayni_mutfak;Irish Soda Bread in a Skillet;Irish;Basic Irish Soda Bread With Cheese;Irish;0.7715167498104596;all-purpose flour, baking soda, milk, salt;bake
+ayni_mutfak;Perfect Crème Brulée;French;Pumpkin Brulee;French;0.7637626158259734;brown sugar, heavy cream, vanilla extract, white sugar, yolk;bake, simmer
+ayni_mutfak;Butterkuchen;German;Sugar Zwieback;German;0.762770071396474;all-purpose flour, butter, egg, milk, salt, water, white sugar;bake
+ayni_mutfak;German Marble Cake;German;Nana's Cranberry Kuchen;German;0.762770071396474;all-purpose flour, baking powder, butter, egg, milk, salt, white sugar;bake
+ayni_mutfak;Chef John's Corned Beef Hash;Irish;Easy Irish Colcannon;Irish;0.762770071396474;black pepper, butter, green onion, potato, salt;boil, reduce, simmer
+ayni_mutfak;Octoberfest German Potato Salad;German;My Tangy German Potato Salad;German;0.7453559924999299;black pepper, cider vinegar, mayonnaise, parsley, potato, salt, white sugar;boil, reduce, simmer
+ayni_mutfak;Easy Cheese Souffles;French;Best Madeleines (French Butter Cakes);French;0.7378647873726218;all-purpose flour, egg, lemon zest, salt, vanilla extract, white sugar;bake
+ayni_mutfak;Sky-High Yorkshire Pudding;British;Quick and Easy Yorkshire Pudding;British;0.7302967433402215;all-purpose flour, egg, milk;bake
+ayni_mutfak;Spanish Flan;Spanish;Simple and Creamy Spanish Flan;Spanish;0.7216878364870323;evaporated milk, sweetened condensed milk, vanilla extract, white sugar;bake
+ayni_mutfak;Mediterranean Black Olive Bread;Italian;Ciabatta Bread;Italian;0.7171371656006361;bread flour, olive oil, salt, water, white sugar;bake
+ayni_mutfak;Irish Dairy Cake;Irish;Irish Pound Cake;Irish;0.7171371656006361;all-purpose flour, butter, cream cheese, vanilla extract, white sugar;bake
+ayni_mutfak;Corned Beef and Cabbage;Irish;Chef John's Corned Beef and Cabbage;Irish;0.7171371656006361;beef brisket spice packet, cabbage, carrot, red potato;reduce, simmer
+farkli_mutfak;Simple Scones;British;Irish Soda Bread;Irish;0.9045340337332909;all-purpose flour, baking powder, baking soda, egg, raisins, salt, sour cream, white sugar;bake
+farkli_mutfak;Nana's Cranberry Kuchen;German;Scones;British;0.8944271909999159;all-purpose flour, baking powder, butter, egg, milk, salt, white sugar;bake
+farkli_mutfak;Kagianas (Greek Eggs and Tomato);Greek;Spanish Omelette;Spanish;0.8660254037844387;black pepper, egg, olive oil, salt, tomato;reduce
+farkli_mutfak;Breadsticks;Italian;Brioche;French;0.8581163303210333;active yeast, all-purpose flour, butter, egg, salt, vegetable oil, water, white sugar;bake
+farkli_mutfak;English Caraway Cake;British;McNamara's Irish Soda Bread;Irish;0.8432740427115678;all-purpose flour, baking powder, butter, egg, milk, salt, white sugar;bake
+farkli_mutfak;German Pancakes;German;Quick and Easy Yorkshire Pudding;British;0.8333333333333336;all-purpose flour, butter, egg, milk;bake
+farkli_mutfak;Versunkener Apfelkuchen (German Sunken Apple Cake);German;Lemon Madeleines;French;0.8249579113843054;all-purpose flour, baking powder, confectioners sugar, egg, unsalted butter, white sugar;bake
+farkli_mutfak;Irish Tea Cake;Irish;Blueberry Pudding with Hard Sauce;British;0.8215838362577492;all-purpose flour, baking powder, butter, confectioners sugar, egg, milk, vanilla extract, white sugar;bake
+farkli_mutfak;Vasilopita;Greek;Sugar Zwieback;German;0.7833494518006402;active yeast, butter, egg, milk, nutmeg, salt, water, white sugar;bake
+farkli_mutfak;Air Fryer Lava Cakes Recipe;British;Fondant au Chocolat;French;0.7777777777777779;all-purpose flour, egg, salt, semisweet chocolate chips, unsalted butter, vanilla extract;microwave
+farkli_mutfak;Traditional Pita Breads;Greek;Valentino's Pizza Crust;Italian;0.7715167498104596;active yeast, all-purpose flour, salt, water;bake
+farkli_mutfak;Blender Yorkshire Pudding;British;Basic Irish Soda Bread With Cheese;Irish;0.7715167498104596;all-purpose flour, egg, milk, salt;bake
+farkli_mutfak;Oeufs a la Neige (Floating Islands);French;Simple Custard;British;0.7715167498104596;egg, vanilla extract, white sugar, whole milk;boil
+farkli_mutfak;Hot Cross Buns;British;Butterkuchen;German;0.7606388292556648;all-purpose flour, butter, cinnamon, egg, milk, salt, water, white sugar;bake
+farkli_mutfak;Easiest Focaccia Recipe;Italian;German Brotchen Rolls;German;0.7559289460184543;active yeast, all-purpose flour, salt, water, white sugar;bake
+farkli_mutfak;Madeira Fingers;British;Best Madeleines (French Butter Cakes);French;0.7559289460184543;all-purpose flour, butter, egg, salt, white sugar;bake
+farkli_mutfak;Brennan's Irish Soda Bread;Irish;Basic British Scones;British;0.7499999999999999;all-purpose flour, baking soda, milk, salt, white sugar;bake
+farkli_mutfak;Mediterranean Black Olive Bread;Italian;English Muffin Bread;British;0.7378647873726218;active yeast, bread flour, cornmeal, salt, water, white sugar;bake
+farkli_mutfak;Sweet Irish Bread;Irish;Oma Kiener's Hazelnut Christmas Cookies;German;0.7378647873726218;all-purpose flour, baking soda, butter, egg, salt, white sugar;bake
+farkli_mutfak;Greek Pasta Salad;Greek;Best Gazpacho;Spanish;0.7348469228349533;black pepper, cucumber, extra-virgin olive oil, garlic, red onion, red wine vinegar, salt, tomato;boil
+farkli_mutfak;Tartiflette (French Cheese and Potato Casserole);French;Irish Potato Soup;Irish;0.7302967433402215;bacon, black pepper, onion, potato, salt;boil, reduce, simmer
+farkli_mutfak;Spinach and Rice (Spanakorizo);Greek;Cindy's Yellow Rice;Spanish;0.7252406676228421;black pepper, olive oil, onion, salt, water, white rice;boil, reduce, simmer
+farkli_mutfak;Black Forest Cake;German;Pasticiotti;Italian;0.7161148740394329;all-purpose flour, baking powder, confectioners sugar, cornstarch, egg, milk, salt, vanilla extract, white sugar;bake
+farkli_mutfak;Honey Cake I;German;Samhain Pumpkin Bread;Irish;0.7161148740394329;all-purpose flour, allspice, baking soda, clove, egg, salt, vegetable oil, water, white sugar;bake
+farkli_mutfak;Cream Puffs I;French;Basque Cake;Spanish;0.7144345083117604;all-purpose flour, egg, milk, vanilla extract, white sugar;bake, boil
+farkli_mutfak;Irish Dairy Cake;Irish;Langues de Chat;French;0.7142857142857141;all-purpose flour, butter, vanilla extract, white sugar;bake
+farkli_mutfak;Eclairs;French;Dutch Babies;German;0.7126966450997985;all-purpose flour, butter, confectioners sugar, egg, milk, salt;bake, reduce
+farkli_mutfak;German Plum Cake;German;Double Chocolate Biscotti;Italian;0.7071067811865475;all-purpose flour, baking powder, butter, egg, white sugar;bake
+farkli_mutfak;Plum Custard Kuchen;German;British Butterfly Cakes;British;0.7071067811865475;baking powder, butter, egg, vanilla extract, white sugar;bake
+farkli_mutfak;Pumpkin Pecan Biscotti;Italian;Homemade Pound Cake;British;0.7016464154456235;all-purpose flour, baking powder, egg, nutmeg, salt, vanilla extract, white sugar;bake

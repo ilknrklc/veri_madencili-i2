@@ -1,0 +1,8 @@
+﻿karsilastirma;olcut;deger
+Jaccard - Cosine;Spearman sıra korelasyonu (21 mutfak çifti);0.726
+Jaccard - Cosine;En benzer 5 çiftte ortak çift sayısı;3
+K-Means - Hiyerarşik;Saflık: K-Means kümelerinin hiyerarşik 2 grupla örtüşmesi;0.606
+Kararlılık (seed1);Ana örneklemle Cosine sıralaması Spearman;0.969
+Kararlılık (seed1);Hiyerarşik 2 grup ana örneklemle aynı mı;evet
+Kararlılık (seed7);Ana örneklemle Cosine sıralaması Spearman;0.913
+Kararlılık (seed7);Hiyerarşik 2 grup ana örneklemle aynı mı;evet

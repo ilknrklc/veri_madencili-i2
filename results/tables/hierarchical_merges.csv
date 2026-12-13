@@ -1,0 +1,7 @@
+﻿adim;grup_1;grup_2;mesafe;benzerlik
+1;British;German;0.0767;0.9233
+2;Irish;British, German;0.0944;0.9056
+3;French;Irish, British, German;0.1123;0.8877
+4;Italian;Spanish;0.1292;0.8708
+5;Greek;Italian, Spanish;0.1402;0.8598
+6;French, Irish, British, German;Greek, Italian, Spanish;0.2423;0.7577
