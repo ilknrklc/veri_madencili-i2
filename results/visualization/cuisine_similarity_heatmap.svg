@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="682" height="674" viewBox="0 0 682 674">
+<rect width="100%" height="100%" fill="#fff"/>
+<style>text{font-family:Arial,sans-serif;fill:#273449}.title{font-size:22px;font-weight:bold}.label{font-size:13px}.small{font-size:11px}</style>
+<text x="148" y="36" class="title">Cuisine similarity (Cosine)</text>
+<text x="148" y="62" class="small">Ingredient and cooking-method profiles; diagonal = self-similarity</text>
+<text x="184" y="91" text-anchor="middle" class="label">British</text>
+<text x="138" y="146" text-anchor="end" class="label">British</text>
+<text x="256" y="91" text-anchor="middle" class="label">French</text>
+<text x="138" y="218" text-anchor="end" class="label">French</text>
+<text x="328" y="91" text-anchor="middle" class="label">German</text>
+<text x="138" y="290" text-anchor="end" class="label">German</text>
+<text x="400" y="91" text-anchor="middle" class="label">Greek</text>
+<text x="138" y="362" text-anchor="end" class="label">Greek</text>
+<text x="472" y="91" text-anchor="middle" class="label">Irish</text>
+<text x="138" y="434" text-anchor="end" class="label">Irish</text>
+<text x="544" y="91" text-anchor="middle" class="label">Italian</text>
+<text x="138" y="506" text-anchor="end" class="label">Italian</text>
+<text x="616" y="91" text-anchor="middle" class="label">Spanish</text>
+<text x="138" y="578" text-anchor="end" class="label">Spanish</text>
+<rect x="148" y="105" width="72" height="72" fill="#b44132" stroke="white" stroke-width="2"/>
+<text x="184" y="146" text-anchor="middle" class="label">1.00</text>
+<rect x="220" y="105" width="72" height="72" fill="#bd5747" stroke="white" stroke-width="2"/>
+<text x="256" y="146" text-anchor="middle" class="label">0.88</text>
+<rect x="292" y="105" width="72" height="72" fill="#b94e3f" stroke="white" stroke-width="2"/>
+<text x="328" y="146" text-anchor="middle" class="label">0.92</text>
+<rect x="364" y="105" width="72" height="72" fill="#ca7565" stroke="white" stroke-width="2"/>
+<text x="400" y="146" text-anchor="middle" class="label">0.71</text>
+<rect x="436" y="105" width="72" height="72" fill="#bb5344" stroke="white" stroke-width="2"/>
+<text x="472" y="146" text-anchor="middle" class="label">0.90</text>
+<rect x="508" y="105" width="72" height="72" fill="#ca7766" stroke="white" stroke-width="2"/>
+<text x="544" y="146" text-anchor="middle" class="label">0.70</text>
+<rect x="580" y="105" width="72" height="72" fill="#cf8271" stroke="white" stroke-width="2"/>
+<text x="616" y="146" text-anchor="middle" class="label">0.64</text>
+<rect x="148" y="177" width="72" height="72" fill="#bd5747" stroke="white" stroke-width="2"/>
+<text x="184" y="218" text-anchor="middle" class="label">0.88</text>
+<rect x="220" y="177" width="72" height="72" fill="#b44132" stroke="white" stroke-width="2"/>
+<text x="256" y="218" text-anchor="middle" class="label">1.00</text>
+<rect x="292" y="177" width="72" height="72" fill="#bc5445" stroke="white" stroke-width="2"/>
+<text x="328" y="218" text-anchor="middle" class="label">0.89</text>
+<rect x="364" y="177" width="72" height="72" fill="#c05f4f" stroke="white" stroke-width="2"/>
+<text x="400" y="218" text-anchor="middle" class="label">0.83</text>
+<rect x="436" y="177" width="72" height="72" fill="#bb5344" stroke="white" stroke-width="2"/>
+<text x="472" y="218" text-anchor="middle" class="label">0.90</text>
+<rect x="508" y="177" width="72" height="72" fill="#bf5c4d" stroke="white" stroke-width="2"/>
+<text x="544" y="218" text-anchor="middle" class="label">0.84</text>
+<rect x="580" y="177" width="72" height="72" fill="#c16050" stroke="white" stroke-width="2"/>
+<text x="616" y="218" text-anchor="middle" class="label">0.82</text>
+<rect x="148" y="249" width="72" height="72" fill="#b94e3f" stroke="white" stroke-width="2"/>
+<text x="184" y="290" text-anchor="middle" class="label">0.92</text>
+<rect x="220" y="249" width="72" height="72" fill="#bc5445" stroke="white" stroke-width="2"/>
+<text x="256" y="290" text-anchor="middle" class="label">0.89</text>
+<rect x="292" y="249" width="72" height="72" fill="#b44132" stroke="white" stroke-width="2"/>
+<text x="328" y="290" text-anchor="middle" class="label">1.00</text>
+<rect x="364" y="249" width="72" height="72" fill="#c56b5a" stroke="white" stroke-width="2"/>
+<text x="400" y="290" text-anchor="middle" class="label">0.77</text>
+<rect x="436" y="249" width="72" height="72" fill="#ba5040" stroke="white" stroke-width="2"/>
+<text x="472" y="290" text-anchor="middle" class="label">0.91</text>
+<rect x="508" y="249" width="72" height="72" fill="#c66e5d" stroke="white" stroke-width="2"/>
+<text x="544" y="290" text-anchor="middle" class="label">0.75</text>
+<rect x="580" y="249" width="72" height="72" fill="#c7705f" stroke="white" stroke-width="2"/>
+<text x="616" y="290" text-anchor="middle" class="label">0.74</text>
+<rect x="148" y="321" width="72" height="72" fill="#ca7565" stroke="white" stroke-width="2"/>
+<text x="184" y="362" text-anchor="middle" class="label">0.71</text>
+<rect x="220" y="321" width="72" height="72" fill="#c05f4f" stroke="white" stroke-width="2"/>
+<text x="256" y="362" text-anchor="middle" class="label">0.83</text>
+<rect x="292" y="321" width="72" height="72" fill="#c56b5a" stroke="white" stroke-width="2"/>
+<text x="328" y="362" text-anchor="middle" class="label">0.77</text>
+<rect x="364" y="321" width="72" height="72" fill="#b44132" stroke="white" stroke-width="2"/>
+<text x="400" y="362" text-anchor="middle" class="label">1.00</text>
+<rect x="436" y="321" width="72" height="72" fill="#c66c5c" stroke="white" stroke-width="2"/>
+<text x="472" y="362" text-anchor="middle" class="label">0.76</text>
+<rect x="508" y="321" width="72" height="72" fill="#be594a" stroke="white" stroke-width="2"/>
+<text x="544" y="362" text-anchor="middle" class="label">0.86</text>
+<rect x="580" y="321" width="72" height="72" fill="#be5a4a" stroke="white" stroke-width="2"/>
+<text x="616" y="362" text-anchor="middle" class="label">0.86</text>
+<rect x="148" y="393" width="72" height="72" fill="#bb5344" stroke="white" stroke-width="2"/>
+<text x="184" y="434" text-anchor="middle" class="label">0.90</text>
+<rect x="220" y="393" width="72" height="72" fill="#bb5344" stroke="white" stroke-width="2"/>
+<text x="256" y="434" text-anchor="middle" class="label">0.90</text>
+<rect x="292" y="393" width="72" height="72" fill="#ba5040" stroke="white" stroke-width="2"/>
+<text x="328" y="434" text-anchor="middle" class="label">0.91</text>
+<rect x="364" y="393" width="72" height="72" fill="#c66c5c" stroke="white" stroke-width="2"/>
+<text x="400" y="434" text-anchor="middle" class="label">0.76</text>
+<rect x="436" y="393" width="72" height="72" fill="#b44132" stroke="white" stroke-width="2"/>
+<text x="472" y="434" text-anchor="middle" class="label">1.00</text>
+<rect x="508" y="393" width="72" height="72" fill="#c46858" stroke="white" stroke-width="2"/>
+<text x="544" y="434" text-anchor="middle" class="label">0.78</text>
+<rect x="580" y="393" width="72" height="72" fill="#c56b5b" stroke="white" stroke-width="2"/>
+<text x="616" y="434" text-anchor="middle" class="label">0.76</text>
+<rect x="148" y="465" width="72" height="72" fill="#ca7766" stroke="white" stroke-width="2"/>
+<text x="184" y="506" text-anchor="middle" class="label">0.70</text>
+<rect x="220" y="465" width="72" height="72" fill="#bf5c4d" stroke="white" stroke-width="2"/>
+<text x="256" y="506" text-anchor="middle" class="label">0.84</text>
+<rect x="292" y="465" width="72" height="72" fill="#c66e5d" stroke="white" stroke-width="2"/>
+<text x="328" y="506" text-anchor="middle" class="label">0.75</text>
+<rect x="364" y="465" width="72" height="72" fill="#be594a" stroke="white" stroke-width="2"/>
+<text x="400" y="506" text-anchor="middle" class="label">0.86</text>
+<rect x="436" y="465" width="72" height="72" fill="#c46858" stroke="white" stroke-width="2"/>
+<text x="472" y="506" text-anchor="middle" class="label">0.78</text>
+<rect x="508" y="465" width="72" height="72" fill="#b44132" stroke="white" stroke-width="2"/>
+<text x="544" y="506" text-anchor="middle" class="label">1.00</text>
+<rect x="580" y="465" width="72" height="72" fill="#bd5848" stroke="white" stroke-width="2"/>
+<text x="616" y="506" text-anchor="middle" class="label">0.87</text>
+<rect x="148" y="537" width="72" height="72" fill="#cf8271" stroke="white" stroke-width="2"/>
+<text x="184" y="578" text-anchor="middle" class="label">0.64</text>
+<rect x="220" y="537" width="72" height="72" fill="#c16050" stroke="white" stroke-width="2"/>
+<text x="256" y="578" text-anchor="middle" class="label">0.82</text>
+<rect x="292" y="537" width="72" height="72" fill="#c7705f" stroke="white" stroke-width="2"/>
+<text x="328" y="578" text-anchor="middle" class="label">0.74</text>
+<rect x="364" y="537" width="72" height="72" fill="#be5a4a" stroke="white" stroke-width="2"/>
+<text x="400" y="578" text-anchor="middle" class="label">0.86</text>
+<rect x="436" y="537" width="72" height="72" fill="#c56b5b" stroke="white" stroke-width="2"/>
+<text x="472" y="578" text-anchor="middle" class="label">0.76</text>
+<rect x="508" y="537" width="72" height="72" fill="#bd5848" stroke="white" stroke-width="2"/>
+<text x="544" y="578" text-anchor="middle" class="label">0.87</text>
+<rect x="580" y="537" width="72" height="72" fill="#b44132" stroke="white" stroke-width="2"/>
+<text x="616" y="578" text-anchor="middle" class="label">1.00</text>
+</svg>
